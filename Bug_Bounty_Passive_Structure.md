@@ -105,7 +105,7 @@ assets can get you banned or legally exposed, even if you find something real.
 Strong passive preparation means understanding the target's product before touching it. This research
 step alone often improves report quality and reduces wasted time
 
-
+• Read official documentation, API references, and help-center articles
 
 
 
