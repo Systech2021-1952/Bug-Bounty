@@ -88,6 +88,30 @@ Quick Comparison Checklist
 
 ## Understanding Scope & Preparing Before Hunting
 📜 How to Read Program Rules
+Every program has a policy page describing rules of engagement. Read it fully before testing anything.
+Pay close attention to disallowed testing methods, disclosure rules, and any special instructions (e.g.,
+rate limits, account creation rules, or required headers/identifiers).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
