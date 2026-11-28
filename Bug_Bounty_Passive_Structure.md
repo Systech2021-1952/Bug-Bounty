@@ -93,7 +93,8 @@ Pay close attention to disallowed testing methods, disclosure rules, and any spe
 rate limits, account creation rules, or required headers/identifiers).
 
 🧭 In-Scope vs. Out-of-Scope Assets
-
+Scope defines exactly which domains, apps, or products you're allowed to test. Testing out-of-scope
+assets can get you banned or legally exposed, even if you find something real.
 
 
 
