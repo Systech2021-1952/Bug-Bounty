@@ -92,7 +92,7 @@ Every program has a policy page describing rules of engagement. Read it fully be
 Pay close attention to disallowed testing methods, disclosure rules, and any special instructions (e.g.,
 rate limits, account creation rules, or required headers/identifiers).
 
-
+🧭 In-Scope vs. Out-of-Scope Assets
 
 
 
