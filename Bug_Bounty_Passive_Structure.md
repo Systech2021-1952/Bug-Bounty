@@ -107,7 +107,7 @@ step alone often improves report quality and reduces wasted time
 
 • Read official documentation, API references, and help-center articles.
 • Review changelogs and release notes for recently changed features.
-
+• Check public disclosure platforms for previously reported (and fixed) issues on the same target, to avoid duplicates.
 
 
 
