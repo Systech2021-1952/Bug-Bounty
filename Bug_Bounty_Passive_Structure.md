@@ -98,7 +98,7 @@ assets can get you banned or legally exposed, even if you find something real.
 
 • In-scope: assets explicitly listed by the program as eligible for testing and reward
 • Out-of-scope: assets explicitly excluded — often including third-party services, marketing sites, or staging environments.
-
+• When in doubt, ask the program through official channels before testing — never assume.
 
 
 
