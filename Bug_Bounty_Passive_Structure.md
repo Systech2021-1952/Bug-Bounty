@@ -101,6 +101,7 @@ assets can get you banned or legally exposed, even if you find something real.
 • When in doubt, ask the program through official channels before testing — never assume.
 
 
+📚 Study Before You Test
 
 
 
