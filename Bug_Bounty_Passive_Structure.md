@@ -96,7 +96,7 @@ rate limits, account creation rules, or required headers/identifiers).
 Scope defines exactly which domains, apps, or products you're allowed to test. Testing out-of-scope
 assets can get you banned or legally exposed, even if you find something real.
 
-
+• In-scope: assets explicitly listed by the program as eligible for testing and reward
 
 
 
