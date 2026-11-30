@@ -124,6 +124,8 @@ Preparation Checklist
 ✔ I have reviewed available documentation and changelogs.
 
 ✔ I have checked public disclosures for previously found issues
+
+✔ I understand the core purpose and user flows of the target product
 ```
 
 
