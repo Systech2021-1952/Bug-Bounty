@@ -128,6 +128,7 @@ Preparation Checklist
 ✔ I understand the core purpose and user flows of the target product
 ```
 
+## Organizing Your Bug Bounty Workflow
 
 
 
