@@ -114,7 +114,7 @@ step alone often improves report quality and reduces wasted time
 
 • Understand the business context — what the product does and who uses it.
 
-
+> Preparation Checklist
 
 
 
