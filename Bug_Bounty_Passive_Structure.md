@@ -130,7 +130,8 @@ Preparation Checklist
 
 ## Organizing Your Bug Bounty Workflow
 🗂 Managing Notes, Screenshots & Targets
-
+A consistent, organized system saves enormous time and prevents lost findings. Many experienced
+hunters lose valid bugs simply because they were never written down properly.
 
 
 
