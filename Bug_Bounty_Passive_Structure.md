@@ -132,7 +132,7 @@ Preparation Checklist
 🗂 Managing Notes, Screenshots & Targets
 
 A consistent, organized system saves enormous time and prevents lost findings. Many experienced hunters lose valid bugs simply because they were never written down properly.
-
+• Keep a dedicated folder or note-taking tool per target/program.
 
 
 
