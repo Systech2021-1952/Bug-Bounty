@@ -117,7 +117,7 @@ step alone often improves report quality and reduces wasted time
 > Preparation Checklist
 
 ✔ I have fully read the program's policy and rules of engagement.
-
+✔ I have a clear list of in-scope and out-of-scope assets.
 
 
 
