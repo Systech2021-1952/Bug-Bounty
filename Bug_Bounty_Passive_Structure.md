@@ -102,6 +102,7 @@ assets can get you banned or legally exposed, even if you find something real.
 
 
 📚 Study Before You Test
+
 Strong passive preparation means understanding the target's product before touching it. This research
 step alone often improves report quality and reduces wasted time
 
@@ -111,7 +112,7 @@ step alone often improves report quality and reduces wasted time
 
 • Check public disclosure platforms for previously reported (and fixed) issues on the same target, to avoid duplicates.
 
-
+• Understand the business context — what the product does and who uses it.
 
 
 
