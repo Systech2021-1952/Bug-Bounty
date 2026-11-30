@@ -122,6 +122,8 @@ Preparation Checklist
 ✔ I have a clear list of in-scope and out-of-scope assets.
 
 ✔ I have reviewed available documentation and changelogs.
+
+✔ I have checked public disclosures for previously found issues
 ```
 
 
