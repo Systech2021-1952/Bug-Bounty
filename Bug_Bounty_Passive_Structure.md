@@ -129,7 +129,7 @@ Preparation Checklist
 ```
 
 ## Organizing Your Bug Bounty Workflow
-
+🗂 Managing Notes, Screenshots & Targets
 
 
 
