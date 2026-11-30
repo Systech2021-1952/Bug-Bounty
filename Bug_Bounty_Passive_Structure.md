@@ -135,6 +135,6 @@ A consistent, organized system saves enormous time and prevents lost findings. M
 
 • Keep a dedicated folder or note-taking tool per target/program.
 
-
+• Save screenshots and request/response evidence as you go, not after the fact.
 
 
