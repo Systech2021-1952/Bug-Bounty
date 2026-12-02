@@ -146,7 +146,7 @@ A consistent, organized system saves enormous time and prevents lost findings. M
 
 • Set a fixed time block per session rather than hunting indefinitely.
 
-
+• Prioritize high-value scope areas first, based on your preparation research.
 
 
 
