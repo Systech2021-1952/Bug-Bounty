@@ -153,8 +153,14 @@ A consistent, organized system saves enormous time and prevents lost findings. M
 • Review your notes at the start of each session instead of restarting from scratch.
 
 
+🔄 A Simple Workflow to Track Progress
 
-
+|Stage |Action |Output |
+|---|---|---|
+|1. |Select Choose program & asset based on scope research |Target shortlist |
+|2. |Prepare Study docs, changelogs, disclosures |Research notes |
+|3. |Test Hands-on review within allowed scope |Findings log |
+|4. |Document Write up evidence and reproduction steps |Draft report |
 
 
 
