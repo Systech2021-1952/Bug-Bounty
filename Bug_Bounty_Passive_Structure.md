@@ -137,4 +137,4 @@ A consistent, organized system saves enormous time and prevents lost findings. M
 
 • Save screenshots and request/response evidence as you go, not after the fact.
 
-
+• Maintain a running list of tested areas to avoid duplicate effort.
