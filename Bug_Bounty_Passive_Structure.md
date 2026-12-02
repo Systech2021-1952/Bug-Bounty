@@ -157,11 +157,12 @@ A consistent, organized system saves enormous time and prevents lost findings. M
 
 |Stage |Action |Output |
 |---|---|---|
-|1. |Select Choose program & asset based on scope research |Target shortlist |
-|2. |Prepare Study docs, changelogs, disclosures |Research notes |
-|3. |Test Hands-on review within allowed scope |Findings log |
-|4. |Document Write up evidence and reproduction steps |Draft report |
-
+|1. Select |Choose program & asset based on scope research |Target shortlist |
+|2. Prepare |Study docs, changelogs, disclosures |Research notes |
+|3. Test |Hands-on review within allowed scope |Findings log |
+|4. Document |Write up evidence and reproduction steps |Draft report |
+|5. Submit |Send report and track triage status |Submitted report |
+|6. Follow-up |Respond to triager questions promptly |Resolved/Paid |
 
 
 
