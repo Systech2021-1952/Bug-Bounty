@@ -185,7 +185,7 @@ triaged. Use a consistent structure every time:
 |Impact |Realistic explanation of business/user impact if exploited |
 |Evidence |Screenshots, request/response captures, or short video clips |
 
-
+⚠ Common Reporting Mistakes to Avoid
 
 
 
