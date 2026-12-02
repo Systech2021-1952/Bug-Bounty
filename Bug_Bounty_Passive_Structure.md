@@ -150,7 +150,7 @@ A consistent, organized system saves enormous time and prevents lost findings. M
 
 • Take regular breaks — fatigue leads to missed details and weak reports.
 
-
+• Review your notes at the start of each session instead of restarting from scratch.
 
 
 
