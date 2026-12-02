@@ -144,6 +144,7 @@ A consistent, organized system saves enormous time and prevents lost findings. M
 
 ⏱ Time Management Tips
 
+• Set a fixed time block per session rather than hunting indefinitely.
 
 
 
