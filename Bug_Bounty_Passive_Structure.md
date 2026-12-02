@@ -186,6 +186,7 @@ triaged. Use a consistent structure every time:
 |Evidence |Screenshots, request/response captures, or short video clips |
 
 ⚠ Common Reporting Mistakes to Avoid
+
 • Vague titles like “Security Issue Found” instead of specific, descriptive ones.
 • Missing or unclear reproduction steps that force the triager to guess.
 
