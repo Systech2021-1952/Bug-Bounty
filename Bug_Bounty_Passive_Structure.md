@@ -166,7 +166,7 @@ A consistent, organized system saves enormous time and prevents lost findings. M
 
 > Workflow Tip
 
-A simple spreadsheet with columns for Target, Status, Date, and Notes is often enough to stay organized
+> A simple spreadsheet with columns for Target, Status, Date, and Notes is often enough to stay organized
 — complexity isn't required, consistency is.
 
 
