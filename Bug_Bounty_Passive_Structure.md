@@ -173,7 +173,8 @@ A consistent, organized system saves enormous time and prevents lost findings. M
 ### Writing High-Quality Bug Reports
 
 📝 Structure of a Professional Report
-
+A clear, well-structured report is often the single biggest factor in how quickly and favorably a report is
+triaged. Use a consistent structure every time:
 
 
 
