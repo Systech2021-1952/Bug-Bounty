@@ -172,7 +172,7 @@ A consistent, organized system saves enormous time and prevents lost findings. M
 
 ### Writing High-Quality Bug Reports
 
-
+📝 Structure of a Professional Report
 
 
 
