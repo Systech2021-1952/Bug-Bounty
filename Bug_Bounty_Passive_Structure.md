@@ -164,6 +164,7 @@ A consistent, organized system saves enormous time and prevents lost findings. M
 |5. Submit |Send report and track triage status |Submitted report |
 |6. Follow-up |Respond to triager questions promptly |Resolved/Paid |
 
+
 > Workflow Tip
 > 
 > A simple spreadsheet with columns for Target, Status, Date, and Notes is often enough to stay organized
