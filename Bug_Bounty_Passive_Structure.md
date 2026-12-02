@@ -148,7 +148,7 @@ A consistent, organized system saves enormous time and prevents lost findings. M
 
 • Prioritize high-value scope areas first, based on your preparation research.
 
-
+• Take regular breaks — fatigue leads to missed details and weak reports.
 
 
 
