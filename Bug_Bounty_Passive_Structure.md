@@ -177,7 +177,13 @@ A consistent, organized system saves enormous time and prevents lost findings. M
 A clear, well-structured report is often the single biggest factor in how quickly and favorably a report is
 triaged. Use a consistent structure every time:
 
-
+|Section |Purpose |
+|---|---|
+Title Short, specific, describes the issue and affected component
+Summary 1–3 sentences explaining what the issue is and why it matters
+Reproduction Steps Numbered, step-by-step instructions a triager can follow exactly
+Impact Realistic explanation of business/user impact if exploited
+Evidence Screenshots, request/response captures, or short video clips
 
 
 
