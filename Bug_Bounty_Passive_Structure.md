@@ -197,9 +197,9 @@ triaged. Use a consistent structure every time:
 
 • Bundling multiple unrelated issues into a single report.
 
-```
- Report Quality Checklist
 
+ > Report Quality Checklist
+ >
  ✔ Title is specific and describes the affected component.
  
  ✔ Summary clearly explains the issue in plain language.
@@ -211,7 +211,7 @@ triaged. Use a consistent structure every time:
  ✔ Evidence (screenshots/clips) is attached and clearly labeled.
 
  ✔ Report has been proofread before submission.
-```
+
 
 
 
