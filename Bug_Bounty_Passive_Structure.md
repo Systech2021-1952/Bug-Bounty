@@ -193,6 +193,7 @@ triaged. Use a consistent structure every time:
 
 • Overstated impact claims that don't match the actual risk.
 
+• Submitting without proofreading — typos and disorganized formatting reduce credibility.
 
 
 
