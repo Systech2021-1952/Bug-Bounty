@@ -195,6 +195,7 @@ triaged. Use a consistent structure every time:
 
 • Submitting without proofreading — typos and disorganized formatting reduce credibility.
 
+• Bundling multiple unrelated issues into a single report.
 
 
 
