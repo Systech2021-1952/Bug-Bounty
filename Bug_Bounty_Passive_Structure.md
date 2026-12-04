@@ -200,7 +200,7 @@ triaged. Use a consistent structure every time:
 
  > Report Quality Checklist
  >
- ✔ Title is specific and describes the affected component.
+> ✔ Title is specific and describes the affected component.
  
  ✔ Summary clearly explains the issue in plain language.
 
