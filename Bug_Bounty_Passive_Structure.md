@@ -191,6 +191,7 @@ triaged. Use a consistent structure every time:
 
 • Missing or unclear reproduction steps that force the triager to guess.
 
+• Overstated impact claims that don't match the actual risk.
 
 
 
