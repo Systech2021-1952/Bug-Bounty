@@ -198,7 +198,7 @@ triaged. Use a consistent structure every time:
 • Bundling multiple unrelated issues into a single report.
 
 ```
-> Report Quality Checklist
+ Report Quality Checklist
 
  ✔ Title is specific and describes the affected component.
  
