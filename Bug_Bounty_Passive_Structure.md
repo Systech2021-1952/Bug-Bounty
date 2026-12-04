@@ -200,10 +200,15 @@ triaged. Use a consistent structure every time:
 
 > Report Quality Checklist
 ✔ Title is specific and describes the affected component.
+> 
 ✔ Summary clearly explains the issue in plain language.
+
 ✔ Steps to reproduce are numbered and complete.
+
 ✔ Impact is realistic and tied to business/user risk.
+
 ✔ Evidence (screenshots/clips) is attached and clearly labeled.
+
 ✔ Report has been proofread before submission.
 
 
