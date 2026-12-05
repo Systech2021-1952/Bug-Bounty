@@ -220,7 +220,7 @@ Triagers handle large volumes of reports daily. Clear, calm, and respectful comm
 
 • Respond promptly and politely to requests for clarification.
 
-
+• Provide any additional evidence requested without arguing about severity in the first reply.
 
 
 
