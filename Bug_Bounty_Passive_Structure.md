@@ -232,6 +232,7 @@ Duplicates and informative-only resolutions are a normal part of bug bounty, eve
 
 • Use informative resolutions as feedback to refine your research and reporting approach.
 
+• Never publicly complain about a program's decision — handle disagreements through official channels.
 
 
 
