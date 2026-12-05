@@ -227,6 +227,7 @@ Triagers handle large volumes of reports daily. Clear, calm, and respectful comm
 🔁 Handling Duplicates & Informative Reports
 
 Duplicates and informative-only resolutions are a normal part of bug bounty, even for experienced hunters. How you respond to them matters for your long-term standing.
+
 • Accept duplicate decisions gracefully; ask politely for the original report reference if eligible.
 
 
