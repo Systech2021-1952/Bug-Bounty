@@ -218,7 +218,7 @@ triaged. Use a consistent structure every time:
 
 Triagers handle large volumes of reports daily. Clear, calm, and respectful communication makes your reports easier to process and builds goodwill over time.
 
-
+• Respond promptly and politely to requests for clarification.
 
 
 
