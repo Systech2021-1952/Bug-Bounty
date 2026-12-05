@@ -222,6 +222,6 @@ Triagers handle large volumes of reports daily. Clear, calm, and respectful comm
 
 • Provide any additional evidence requested without arguing about severity in the first reply.
 
-
+• Avoid demanding language around bounty amounts; state your case factually and let the program decide.
 
 
