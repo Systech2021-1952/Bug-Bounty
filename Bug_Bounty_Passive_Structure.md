@@ -216,7 +216,7 @@ triaged. Use a consistent structure every time:
 ### Communication & Reputation
 💬 Communicating Professionally with Triagers
 
-
+Triagers handle large volumes of reports daily. Clear, calm, and respectful communication makes your reports easier to process and builds goodwill over time.
 
 
 
