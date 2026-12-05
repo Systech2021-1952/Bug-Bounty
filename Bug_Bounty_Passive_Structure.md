@@ -224,4 +224,28 @@ Triagers handle large volumes of reports daily. Clear, calm, and respectful comm
 
 • Avoid demanding language around bounty amounts; state your case factually and let the program decide.
 
+🔁 Handling Duplicates & Informative Reports
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
