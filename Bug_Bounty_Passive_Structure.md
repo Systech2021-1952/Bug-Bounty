@@ -243,6 +243,7 @@ Reputation is one of the most valuable long-term assets in bug bounty. Programs 
 
 • Be honest — never exaggerate severity or duplicate someone else's public work.
 
+• Be patient — fair triage takes time; professionalism during waiting periods builds goodwill.
 
 
 
