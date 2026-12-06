@@ -241,7 +241,7 @@ Reputation is one of the most valuable long-term assets in bug bounty. Programs 
 
 • Be consistent — regular, quality submissions build trust faster than occasional brilliance.
 
-
+• Be honest — never exaggerate severity or duplicate someone else's public work.
 
 
 
