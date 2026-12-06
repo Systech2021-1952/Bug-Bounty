@@ -255,7 +255,7 @@ more likely to be invited to private programs and trusted with sensitive scope.
 
 🛣 The Passive Success Roadmap
 
-
+Use this visual flow as a quick reference for the full passive structure, end to end:
 
 
 
