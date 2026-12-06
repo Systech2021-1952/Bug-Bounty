@@ -235,6 +235,13 @@ Duplicates and informative-only resolutions are a normal part of bug bounty, eve
 • Never publicly complain about a program's decision — handle disagreements through official channels.
 
 
+⭐ Building a Strong Reputation
+
+
+
+
+
+
 
 
 
