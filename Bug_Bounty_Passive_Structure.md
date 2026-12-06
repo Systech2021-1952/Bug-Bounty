@@ -237,7 +237,7 @@ Duplicates and informative-only resolutions are a normal part of bug bounty, eve
 
 ⭐ Building a Strong Reputation
 
-
+Reputation is one of the most valuable long-term assets in bug bounty. Programs and triagers remember consistently professional hunters and often treat their future reports with more trust.
 
 
 
