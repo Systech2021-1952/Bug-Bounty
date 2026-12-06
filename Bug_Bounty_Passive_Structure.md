@@ -245,9 +245,11 @@ Reputation is one of the most valuable long-term assets in bug bounty. Programs 
 
 • Be patient — fair triage takes time; professionalism during waiting periods builds goodwill.
 
-
-
-
+```
+Reputation Principle
+Hunters who are calm, clear, and professional — even when reports are rejected or duplicated — are far
+more likely to be invited to private programs and trusted with sensitive scope.
+```
 
 
 
