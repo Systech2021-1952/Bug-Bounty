@@ -287,8 +287,8 @@ Hunters who treat the passive structure as seriously as their technical skills a
 bounty into a stable, professional pursuit rather than a one-off lucky win.
 
 | Remember |
-Platforms and programs change, payouts vary, and trends shift — but a disciplined passive structure
-stays valuable forever. Master it once, and it supports every program you hunt on. |
+| Platforms and programs change, payouts vary, and trends shift — but a disciplined passive structure |
+| stays valuable forever. Master it once, and it supports every program you hunt on. |
 |---|
 
 
