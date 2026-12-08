@@ -264,7 +264,7 @@ Use this visual flow as a quick reference for the full passive structure, end to
 |3 |Organize workflow: notes, screenshots, time management |
 |4 |Write a clear, evidence-backed, professional report |
 |5 |Communicate respectfully through triage and resolution |
-
+|6 |Build reputation through consistency and professionalism |
 
 
 
