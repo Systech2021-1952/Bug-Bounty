@@ -269,10 +269,15 @@ Use this visual flow as a quick reference for the full passive structure, end to
 ✅ Master Passive Skills Checklist
 
 ☑ I evaluate programs on scope, rewards, response time, and duplicate rate.
+
 ☑ I fully read program policy and confirm in-scope/out-of-scope assets.
+
 ☑ I study documentation, changelogs, and prior disclosures before testing.
+
 ☑ I keep organized notes, screenshots, and a tracked target list.
+
 ☑ I manage my time with focused sessions and regular breaks.
+
 ☑ I write reports with a clear title, summary, steps, impact, and evidence.
 
 
