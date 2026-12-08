@@ -292,7 +292,7 @@ Platforms and programs change, payouts vary, and trends shift — but a discipli
 stays valuable forever. Master it once, and it supports every program you hunt on.
 ```
 
-## Completed
+# Completed
 ---
 
 
