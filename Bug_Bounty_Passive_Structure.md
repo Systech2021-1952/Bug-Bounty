@@ -261,7 +261,7 @@ Use this visual flow as a quick reference for the full passive structure, end to
 |---|---|
 |1 |Choose the right platform & program (scope, rewards, response time) |
 |2 |Read rules, confirm scope, and study documentation/disclosures |
-
+|3 |Organize workflow: notes, screenshots, time management |
 
 
 
