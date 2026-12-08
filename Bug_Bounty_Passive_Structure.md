@@ -258,7 +258,7 @@ more likely to be invited to private programs and trusted with sensitive scope.
 Use this visual flow as a quick reference for the full passive structure, end to end:
 
 |Step |Focus |
-
+|---|---|
 
 
 
