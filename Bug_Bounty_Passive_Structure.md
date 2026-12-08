@@ -286,10 +286,10 @@ Long-term bug bounty success is rarely about a single brilliant find — it's ab
 Hunters who treat the passive structure as seriously as their technical skills are the ones who turn bug
 bounty into a stable, professional pursuit rather than a one-off lucky win.
 
-| Remember
+| Remember |
 Platforms and programs change, payouts vary, and trends shift — but a disciplined passive structure
 stays valuable forever. Master it once, and it supports every program you hunt on. |
-
+|---|
 
 
 
