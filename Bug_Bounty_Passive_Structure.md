@@ -266,7 +266,7 @@ Use this visual flow as a quick reference for the full passive structure, end to
 |5 |Communicate respectfully through triage and resolution |
 |6 |Build reputation through consistency and professionalism |
 
-
+✅ Master Passive Skills Checklist
 
 
 
