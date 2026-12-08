@@ -282,6 +282,9 @@ Use this visual flow as a quick reference for the full passive structure, end to
 
 🏁 Final Tips for Consistent Success
 
+Long-term bug bounty success is rarely about a single brilliant find — it's about repeatable habits.
+Hunters who treat the passive structure as seriously as their technical skills are the ones who turn bug
+bounty into a stable, professional pursuit rather than a one-off lucky win.
 
 
 
