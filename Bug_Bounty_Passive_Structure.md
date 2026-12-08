@@ -268,7 +268,7 @@ Use this visual flow as a quick reference for the full passive structure, end to
 
 ✅ Master Passive Skills Checklist
 
-
+☑ I evaluate programs on scope, rewards, response time, and duplicate rate.
 
 
 
