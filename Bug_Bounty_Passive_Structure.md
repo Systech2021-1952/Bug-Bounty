@@ -273,7 +273,7 @@ Use this visual flow as a quick reference for the full passive structure, end to
 ☑ I study documentation, changelogs, and prior disclosures before testing.
 ☑ I keep organized notes, screenshots, and a tracked target list.
 ☑ I manage my time with focused sessions and regular breaks.
-
+☑ I write reports with a clear title, summary, steps, impact, and evidence.
 
 
 
