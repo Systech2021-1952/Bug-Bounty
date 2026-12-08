@@ -280,6 +280,7 @@ Use this visual flow as a quick reference for the full passive structure, end to
 
 ☑ I write reports with a clear title, summary, steps, impact, and evidence.
 
+🏁 Final Tips for Consistent Success
 
 
 
